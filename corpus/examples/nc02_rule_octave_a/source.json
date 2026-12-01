@@ -1,0 +1,31 @@
+{
+  "example_id": "nc02_rule_octave_a",
+  "kind": "synthetic",
+  "status": "synthetic",
+  "title": "八度规则（A 小调，合成）",
+  "composer": null,
+  "work": null,
+  "slug": null,
+  "page_no": null,
+  "pdf_page": null,
+  "anchor_label": null,
+  "score_rel_path": "score.musicxml",
+  "key": {
+    "local_tonic_pc": 9,
+    "mode": "minor",
+    "label": "A minor"
+  },
+  "time": {
+    "beats_per_bar": 4,
+    "beat_type": 4
+  },
+  "bass_voice": "P1.S1.V1",
+  "features": [
+    "rule of the octave (minor)",
+    "chromatic alteration G#",
+    "cross-semitone interval_prev",
+    "minor seventh degree"
+  ],
+  "rights": "合成回归例，仅用于本项目测试；无第三方记谱、录音或谱例来源。",
+  "notes": "A 小调，第 1 小节 A2–G#3 七个八分音符 + 八分休止，第 2 小节 A3 全音符。G#3 为临时升高的导音，用来覆盖 qualityOf 的跨半音判定与 interval_prev。"
+}

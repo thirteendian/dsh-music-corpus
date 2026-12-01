@@ -1,0 +1,47 @@
+{
+  "fixture_version": 1,
+  "note": "所有例子均为手工构造的合成测试数据；bk01_demo 为非合成演示样本（占位 cite）。",
+  "examples": [
+    {
+      "example_id": "bk01_demo",
+      "file": "bk01_demo.jsonl",
+      "synthetic": false,
+      "cite": "[[partimento_art#p5]]",
+      "n_events": 5
+    },
+    {
+      "example_id": "nc01_rule_octave_c",
+      "file": "nc01_rule_octave_c.jsonl",
+      "synthetic": true,
+      "cite": null,
+      "n_events": 8
+    },
+    {
+      "example_id": "nc02_rule_octave_a",
+      "file": "nc02_rule_octave_a.jsonl",
+      "synthetic": true,
+      "cite": null,
+      "n_events": 8
+    },
+    {
+      "example_id": "nc03_suspension_4_3",
+      "file": "nc03_suspension_4_3.jsonl",
+      "synthetic": true,
+      "cite": null,
+      "n_events": 3
+    },
+    {
+      "example_id": "nc04_fifth_six_asc",
+      "file": "nc04_fifth_six_asc.jsonl",
+      "synthetic": true,
+      "cite": null,
+      "n_events": 7
+    }
+  ],
+  "synthetic_coverage": {
+    "implied_partimento": 2,
+    "suspension": 1,
+    "imitation_schema": 1,
+    "two_voice": 3
+  }
+}

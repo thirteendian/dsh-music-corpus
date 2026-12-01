@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "音乐语料库",
+    "description": "只读本地 partimento 语料库：浏览谱例、低音检索、逐位置对位统计与出处管理。事件视图，非雕版谱面；当前语料很小，不做范式判定。"
+  },
+  "panel": {
+    "title": "音乐语料库",
+    "intro": "只读的本地 partimento 语料：用事实核对低音、上方音程、数字低音与出处。",
+    "refresh": "刷新",
+    "views": {
+      "library": "谱例库",
+      "search": "低音检索",
+      "counterpoint": "对位统计",
+      "locators": "出处管理"
+    },
+    "status": {
+      "loading": "加载中…",
+      "loadFailed": "加载失败",
+      "empty": "暂无数据",
+      "synthetic": "合成例 · 无书页出处"
+    },
+    "notes": {
+      "smallCorpus": "语料规模很小（≤7 例），结果只表示当前语料里有什么，不支持“历史上常见/倾向于”的结论。",
+      "noPattern": "本轮没有范式判定：命中只表示低音序列相近，不要据此声称 prinner、cadence 或 regola。",
+      "eventView": "事件视图，非雕版谱面：表格展示谱例的逐事件事实，不渲染五线谱。",
+      "fileProtocol": "当前桌面加载方式（file: 协议）不能访问本地 API，请从 DSH Web 界面打开本面板。"
+    }
+  }
+}

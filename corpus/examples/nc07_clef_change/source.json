@@ -1,0 +1,30 @@
+{
+  "example_id": "nc07_clef_change",
+  "kind": "synthetic",
+  "status": "synthetic",
+  "title": "中途换谱号（C 大调，合成）",
+  "composer": null,
+  "work": null,
+  "slug": null,
+  "page_no": null,
+  "pdf_page": null,
+  "anchor_label": null,
+  "score_rel_path": "score.musicxml",
+  "key": {
+    "local_tonic_pc": 0,
+    "mode": "major",
+    "label": "C major"
+  },
+  "time": {
+    "beats_per_bar": 4,
+    "beat_type": 4
+  },
+  "bass_voice": "P1.S1.V1",
+  "features": [
+    "clef change F4 to C4",
+    "same pitch under clef change",
+    "inner voice below bass"
+  ],
+  "rights": "合成回归例，仅用于本项目测试；无第三方记谱、录音或谱例来源。",
+  "notes": "单 part 单谱表两个 voice：第 1 小节 F4 谱号，低音 C3 全音符，内声部 E4/G4；第 2 小节开头换成 C4 谱号，低音 G3 全音符（音高不变，仅读谱位置变），内声部 C3 二分后休止。"
+}

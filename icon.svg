@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="title">
+  <title id="title">音乐语料库</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3.25" y="3.25" width="17.5" height="17.5" rx="4" opacity="0.55"/>
+    <path d="M7 8.5h10M7 11.5h10M7 14.5h10M7 17.5h10" opacity="0.7"/>
+    <path d="M10.5 16.2V8.6l4.5-1.2v7.4"/>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <ellipse cx="9.3" cy="16.4" rx="1.75" ry="1.35" transform="rotate(-18 9.3 16.4)"/>
+    <ellipse cx="13.8" cy="15.1" rx="1.75" ry="1.35" transform="rotate(-18 13.8 15.1)"/>
+  </g>
+</svg>

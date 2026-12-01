@@ -1,0 +1,30 @@
+{
+  "example_id": "nc06_imitation",
+  "kind": "synthetic",
+  "status": "synthetic",
+  "title": "五度模仿（D 小调，合成）",
+  "composer": null,
+  "work": null,
+  "slug": null,
+  "page_no": null,
+  "pdf_page": null,
+  "anchor_label": null,
+  "score_rel_path": "score.musicxml",
+  "key": {
+    "local_tonic_pc": 2,
+    "mode": "minor",
+    "label": "D minor"
+  },
+  "time": {
+    "beats_per_bar": 4,
+    "beat_type": 4
+  },
+  "bass_voice": "P1.S1.V1",
+  "features": [
+    "two voices",
+    "imitation at the fifth",
+    "texture=two_voice"
+  ],
+  "rights": "合成回归例，仅用于本项目测试；无第三方记谱、录音或谱例来源。",
+  "notes": "两个 part：P1 低音动机 D2–F2–A2–D3（二分音符），P2 上方声部延后一小节、以五度（含八度移位）模仿为 A3–C4–E4–A4。上方声部始终高于低音。"
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: partimento-lens
+      name: '@local/partimento-lens'
+      config: {}

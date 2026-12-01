@@ -1,0 +1,56 @@
+{
+  "name": "@local/partimento-lens",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "音乐语料库（Partimento Lens）：只读本地 partimento 语料 Host bundle 与 Web 面板（谱例库、低音检索、对位统计、出处管理）。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/zh.json": "./locale/zh.json",
+    "./locale/en.json": "./locale/en.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "src",
+    "sql",
+    "corpus",
+    "locale",
+    "icon.svg",
+    "docs",
+    "README.md"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test test/unit/*.test.mjs test/e2e/*.test.mjs",
+    "test:unit": "node --test test/unit/*.test.mjs",
+    "test:e2e": "node --test test/e2e/*.test.mjs",
+    "accept": "node scripts/accept.mjs",
+    "build": "node src/cli/corpus.mjs build",
+    "check": "node src/cli/corpus.mjs build --check",
+    "doctor": "node src/cli/corpus.mjs doctor"
+  },
+  "dependencies": {
+    "fast-xml-parser": "5.12.1"
+  },
+  "engines": {
+    "node": ">=22.5.0",
+    "dsh": ">=0.2.2-rc.1 <0.2.3-0"
+  }
+}

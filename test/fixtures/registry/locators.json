@@ -1,0 +1,12 @@
+[
+  {
+    "locator_id": "loc_fixture_book_demo",
+    "text": "[[partimento_art#p5]]",
+    "slug": "partimento_art",
+    "book_page": 5,
+    "pdf_page": 10,
+    "anchor_label": "p5-i1",
+    "anchor_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "resolve_state": "ok"
+  }
+]

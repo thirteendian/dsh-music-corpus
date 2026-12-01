@@ -1,0 +1,30 @@
+{
+  "example_id": "nc05_passing_merge",
+  "kind": "synthetic",
+  "status": "synthetic",
+  "title": "经过音合并（C 大调，合成）",
+  "composer": null,
+  "work": null,
+  "slug": null,
+  "page_no": null,
+  "pdf_page": null,
+  "anchor_label": null,
+  "score_rel_path": "score.musicxml",
+  "key": {
+    "local_tonic_pc": 0,
+    "mode": "major",
+    "label": "C major"
+  },
+  "time": {
+    "beats_per_bar": 4,
+    "beat_type": 4
+  },
+  "bass_voice": "P1.S1.V1",
+  "features": [
+    "passing bass merged",
+    "short note merge (< 1/8)",
+    "bass_events count unchanged"
+  ],
+  "rights": "合成回归例，仅用于本项目测试；无第三方记谱、录音或谱例来源。",
+  "notes": "C3 全音符 | D3 二分 + B2 十六分 + E3 附点四分 + 十六分休止 | F3 全音符。B2（dur_q=0.25）是 D3 与 E3 之间的经过音，构建时应并入前一个低音事件，低音事件数仍为 4。"
+}

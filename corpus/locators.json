@@ -1,0 +1,32 @@
+[
+  {
+    "locator_id": "loc_pa_p5_i1",
+    "text": "[[partimento_art#p5]]",
+    "slug": "partimento_art",
+    "book_page": 5,
+    "pdf_page": 10,
+    "anchor_label": "p5-i1",
+    "anchor_sha256": "4e99983f39f9ae3712ba6a5faefbbab2e82e3fce284939479211f7c617240791",
+    "resolve_state": "ok"
+  },
+  {
+    "locator_id": "loc_bach_p27_ex2",
+    "text": "[[bach_precepts_1994#p27]]",
+    "slug": "bach_precepts_1994",
+    "book_page": 27,
+    "pdf_page": 27,
+    "anchor_label": "Ex. 2",
+    "anchor_sha256": "2ff841e45240e8e055cfedf69f22d44268ed6c27e3d69533828e2ca94ec74df9",
+    "resolve_state": "ok"
+  },
+  {
+    "locator_id": "loc_fen_p2_no1",
+    "text": "[[fenaroli_realizations#p2]]",
+    "slug": "fenaroli_realizations",
+    "book_page": 2,
+    "pdf_page": 2,
+    "anchor_label": "No. 1",
+    "anchor_sha256": "639a92e60a453641d05a29a189cb32a56accf365ee9baabd369c9911836e831f",
+    "resolve_state": "ok"
+  }
+]

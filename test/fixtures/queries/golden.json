@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "contract": "docs/CONTRACT_V0.md v0.2 §4.8 / §5 / §10 T3",
+  "note": "Golden queries derived from the fixture matrix in TEAM_DEVELOPMENT_PLAN_V1.md §5.1. 'match' uses the frozen ranking vocabulary: exact_canonical | approx_canonical | approximate. Subsequence queries must never be reported as canonical matches (CONTRACT §4.4).",
+  "queries": [
+    {
+      "id": "gq01_nc01_full",
+      "description": "整段 nc01（C 大调音阶低音，8 音）——同长度整段，应 exact_canonical 且 top-1=nc01",
+      "bass": ["C3", "D3", "E3", "F3", "G3", "A3", "B3", "C4"],
+      "upper": null,
+      "maxHits": 3,
+      "expect": { "top1": "nc01_rule_octave_c", "match": "exact_canonical" }
+    },
+    {
+      "id": "gq02_nc01_up_p5",
+      "description": "nc01 整段 +P5 移调（G3…G4）——canonical key 对移调不变，仍应 exact_canonical 且 top-1=nc01",
+      "bass": ["G3", "A3", "B3", "C4", "D4", "E4", "F#4", "G4"],
+      "upper": null,
+      "maxHits": 3,
+      "expect": { "top1": "nc01_rule_octave_c", "match": "exact_canonical" }
+    },
+    {
+      "id": "gq03_nc04_full",
+      "description": "整段 nc04（F 大调 5-6 上行，含 Bb 变音，7 音）——top-1=nc04",
+      "bass": ["F2", "G2", "A2", "Bb2", "A2", "G2", "F2"],
+      "upper": null,
+      "maxHits": 3,
+      "expect": { "top1": "nc04_fifth_six_asc", "match": "exact_canonical" }
+    },
+    {
+      "id": "gq04_nc01_prefix",
+      "description": "nc01 前缀 5 音（子序列查询）——top-1=nc01，但不得被报成 canonical 命中（CONTRACT §4.4）",
+      "bass": ["C3", "D3", "E3", "F3", "G3"],
+      "upper": null,
+      "maxHits": 3,
+      "expect": {
+        "top1": "nc01_rule_octave_c",
+        "matchNot": ["exact_canonical", "approx_canonical"]
+      }
+    },
+    {
+      "id": "gq05_nc03_full",
+      "description": "nc03 三低音整段（C3 G2 C3）——top-1=nc03（调性 G 大调，非主音起始，不强制 match 类型）",
+      "bass": ["C3", "G2", "C3"],
+      "upper": null,
+      "maxHits": 3,
+      "expect": { "top1": "nc03_suspension_4_3" }
+    }
+  ]
+}

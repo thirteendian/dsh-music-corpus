@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Music Corpus",
+    "description": "Read-only local partimento corpus: browse examples, search bass lines, inspect position-by-position counterpoint counts, and review locators. Event views, not engraved scores; the corpus is small and the panel makes no pattern claims."
+  },
+  "panel": {
+    "title": "Music Corpus",
+    "intro": "A read-only local partimento corpus: check bass notes, upper-voice intervals, figures, and citations against recorded facts.",
+    "refresh": "Refresh",
+    "views": {
+      "library": "Examples",
+      "search": "Bass search",
+      "counterpoint": "Counterpoint",
+      "locators": "Locators"
+    },
+    "status": {
+      "loading": "Loading…",
+      "loadFailed": "Load failed",
+      "empty": "No data",
+      "synthetic": "Synthetic example · no book page"
+    },
+    "notes": {
+      "smallCorpus": "The corpus is very small (≤7 examples); results only describe what is present here and do not support claims about what was historically common.",
+      "noPattern": "No pattern verdict is made: a hit only means the bass sequence is similar, not that it is a prinner, cadence, or regola.",
+      "eventView": "Event view, not an engraved score: tables show per-event facts and do not render staff notation.",
+      "fileProtocol": "The current desktop loading mode (file: protocol) cannot reach the local API; open this panel from the DSH Web UI."
+    }
+  }
+}

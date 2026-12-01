@@ -1,0 +1,33 @@
+{
+  "example_id": "nc03_suspension_4_3",
+  "kind": "synthetic",
+  "status": "synthetic",
+  "title": "4-3 延留（G 大调，合成）",
+  "composer": null,
+  "work": null,
+  "slug": null,
+  "page_no": null,
+  "pdf_page": null,
+  "anchor_label": null,
+  "score_rel_path": "score.musicxml",
+  "key": {
+    "local_tonic_pc": 7,
+    "mode": "major",
+    "label": "G major"
+  },
+  "time": {
+    "beats_per_bar": 4,
+    "beat_type": 4
+  },
+  "bass_voice": "P1.S1.V1",
+  "features": [
+    "4-3 suspension",
+    "common-tone preparation",
+    "figures_within",
+    "compound figure",
+    "extended figure",
+    "figured-bass placeholder"
+  ],
+  "rights": "合成回归例，仅用于本项目测试；无第三方记谱、录音或谱例来源。",
+  "notes": "两谱表：低音 P1.S1.V1，上方 P1.S2.V1。m1 C3/C4；m2 低音 G2 拆成两个连线二分音符：4 带 extend，后半 3 记在事件内部（figures_within）；上方 C4 同音准备后级进到 B3，形成 4-3。m3–m5 为 figure_kind 覆盖尾：compound 6/4、空 <figure/> placeholder、single 5。"
+}

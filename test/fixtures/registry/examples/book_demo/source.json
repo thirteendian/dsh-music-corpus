@@ -1,0 +1,29 @@
+{
+  "example_id": "book_demo",
+  "kind": "book",
+  "status": "published",
+  "title": "Book fixture (partimento_art p.5)",
+  "composer": null,
+  "work": null,
+  "slug": "partimento_art",
+  "page_no": 5,
+  "pdf_page": 10,
+  "anchor_label": "p5-i1",
+  "score_rel_path": "score.musicxml",
+  "key": {
+    "local_tonic_pc": 0,
+    "mode": "major",
+    "label": "C major"
+  },
+  "time": {
+    "beats_per_bar": 4,
+    "beat_type": 4
+  },
+  "bass_voice": "P1.S1.V1",
+  "features": [
+    "fixture",
+    "book cite"
+  ],
+  "rights": "synthetic fixture for tests",
+  "notes": "book-locator fixture; synthetic notes under a real slug shape"
+}
